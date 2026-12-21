@@ -11,7 +11,7 @@ Sign in with an email magic link to save your prompts.
 ## Tech stack
 
 - **Next.js** (App Router, TypeScript, Tailwind CSS) — hosted free on **Vercel**
-- **Groq** free tier running open models (Llama 3.3 70B by default) for question and prompt generation
+- **Groq** free tier running open-weight models (gpt-oss-120b by default, with automatic fallbacks) for question and prompt generation
 - **Supabase** free tier for email sign-in and prompt history (Postgres + row-level security)
 
 ## Run locally

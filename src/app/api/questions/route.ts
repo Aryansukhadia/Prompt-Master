@@ -22,7 +22,7 @@ export async function POST(request: Request) {
         { role: "system", content: QUESTIONS_SYSTEM },
         { role: "user", content: `My idea:\n"""\n${idea.trim()}\n"""` },
       ],
-      { temperature: 0.5, maxTokens: 1000 },
+      { temperature: 0.5, maxTokens: 3000 },
     );
     return Response.json(sanitize(raw));
   } catch (e) {

@@ -35,7 +35,7 @@ export async function POST(request: Request) {
         { role: "system", content: PROMPT_SYSTEM },
         { role: "user", content: `My idea:\n"""\n${idea.trim()}\n"""\n\nMy answers:\n${qa}` },
       ],
-      { temperature: 0.3, maxTokens: 1800 },
+      { temperature: 0.3 },
     );
     return Response.json(sanitize(raw));
   } catch (e) {
